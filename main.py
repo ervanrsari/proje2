@@ -37,6 +37,7 @@ def kume_islemleri():
         bitis = time.perf_counter()
         sonuclar["birlesim"] = list(birlesim)
         sonuclar["birlesim_suresi"] = f"{bitis - baslangic:.10f} saniye"
+        sonuclar["boyutlar"] = len(birlesim)
 
     
         baslangic = time.perf_counter()

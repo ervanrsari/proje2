@@ -14,13 +14,14 @@
         60,
         30
     ],
-    "birlesim_suresi": "0.0000048999 saniye",
+    "birlesim_suresi": "0.0000050000 saniye",
+    "boyutlar": 13,
     "kesisim": [
         10,
         4,
         5
     ],
-    "kesisim_suresi": "0.0000019001 saniye",
+    "kesisim_suresi": "0.0000024000 saniye",
     "fark_kume1_kume2": [
         1,
         2,
@@ -28,5 +29,5 @@
         20,
         30
     ],
-    "fark_kume1_suresi": "0.0000014999 saniye"
+    "fark_kume1_suresi": "0.0000018999 saniye"
 }
